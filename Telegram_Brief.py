@@ -20,15 +20,16 @@ def toSend_formatter(toSend):
 
 
 ########## ---------------------------------------- GoogleNews RSS ---------------------------------------- ##########
-newsFeed = {'🚢': 
-                {'RSS': 'https://news.google.com/rss/search?q=tanker+tradewinds+when:1d&hl=en-GB&gl=GB&ceid=GB:en',
+newsFeed = {'🚢':
+                {'RSS': 'https://news.google.com/rss/search?q=tanker+OR+oil+tradewinds+when:1d&hl=en-GB&gl=GB&ceid=GB:en',
                 'Limit': 2},
             '🏦': 
-                {'RSS': 'https://news.google.com/rss/search?q=economy+the+guardian+when:1d&hl=en-GB&gl=GB&ceid=GB:en',
+                {'RSS': 'https://news.google.com/rss/search?q=economy+OR+inflation+OR+finance+OR+interest+the+guardian+when:1d&hl=en-GB&gl=GB&ceid=GB:en',
                 'Limit': 2},
             '🤖': 
-                {'RSS': 'https://news.google.com/rss/search?q=technology&hl=en-GB&gl=GB&ceid=GB:en',
+                {'RSS': 'https://news.google.com/rss/search?q=technology+OR+tech&hl=en-GB&gl=GB&ceid=GB:en',
                 'Limit': 1}}
+
 
 
 def news_Retreiver():    
